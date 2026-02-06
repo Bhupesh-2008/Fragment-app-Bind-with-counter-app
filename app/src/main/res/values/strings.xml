@@ -1,0 +1,10 @@
+<resources>
+    <string name="Counter">Counter App 2</string>
+    <string name="this_is_my_linear_activity">This is my Linear Activity</string>
+    <string name="click_me">Click Me!!</string>
+    <string name="counter_app">Counter App</string>
+    <string name="reset">Reset</string>
+    <string name="app_name">Fragment App</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
